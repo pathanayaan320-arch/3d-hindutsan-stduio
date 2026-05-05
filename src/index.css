@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-accent: var(--accent-color);
+  --color-editorial-bg: #0A0A0A;
+  --color-editorial-text: #E4E3E0;
+}
+
+:root {
+  --accent-color: #F27D26;
+  --accent-rgb: 242, 125, 38;
+  --bg-color: #030303;
+  --text-color: #E4E3E0;
+  --text-muted: #666666;
+  --surface-color: rgba(255, 255, 255, 0.05);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --selection-bg: var(--accent-color);
+  --selection-text: #000000;
+}
+
+.light {
+  --bg-color: #F5F5F7;
+  --text-color: #1A1A1A;
+  --text-muted: #888888;
+  --surface-color: rgba(0, 0, 0, 0.03);
+  --border-color: rgba(0, 0, 0, 0.1);
+  --selection-bg: var(--accent-color);
+  --selection-text: #ffffff;
+}
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-accent: var(--accent-color);
+  --color-editorial-bg: var(--bg-color);
+  --color-editorial-text: var(--text-color);
+}
+
+.theme-orange {
+  --accent-color: #F27D26;
+  --accent-rgb: 242, 125, 38;
+}
+
+.theme-red {
+  --accent-color: #DC2626;
+  --accent-rgb: 220, 38, 38;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  overflow-x: hidden;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+canvas {
+  touch-action: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.border-frame {
+  position: fixed;
+  inset: 0;
+  border: 12px solid var(--color-editorial-bg);
+  pointer-events: none;
+  z-index: 100;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+  color: transparent;
+}
